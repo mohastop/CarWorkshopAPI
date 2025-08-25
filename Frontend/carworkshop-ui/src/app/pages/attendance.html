@@ -1,0 +1,27 @@
+<h2>Attendance</h2>
+
+<div style="margin-bottom:12px; display:flex; gap:8px">
+  <button (click)="checkIn()"  style="padding:8px 12px;border:none;border-radius:8px;background:#22c55e;color:#fff">Check In</button>
+  <button (click)="checkOut()" style="padding:8px 12px;border:none;border-radius:8px;background:#ef4444;color:#fff">Check Out</button>
+  <button (click)="refresh()"  style="padding:8px 12px;border:1px solid #ddd;border-radius:8px;background:#fff">Refresh</button>
+</div>
+
+<dx-data-grid
+  [dataSource]="store"
+  keyExpr="attendanceID"
+  [showBorders]="true"
+  [rowAlternationEnabled]="true"
+  [columnAutoWidth]="true"
+  [columnHidingEnabled]="true"
+  [hoverStateEnabled]="true"
+>
+  <dxo-filter-row [visible]="true"></dxo-filter-row>
+  <dxo-search-panel [visible]="true" placeholder="Search..."></dxo-search-panel>
+  <dxo-paging [pageSize]="10"></dxo-paging>
+
+  <dxi-column dataField="attendanceID" caption="ID" [allowEditing]="false" width="80"></dxi-column>
+  <dxi-column dataField="employeeID" caption="Employee ID" width="120"></dxi-column>
+  <dxi-column dataField="checkInAt" caption="Check-In" dataType="datetime"></dxi-column>
+  <dxi-column dataField="checkOutAt" caption="Check-Out" dataType="datetime"></dxi-column>
+  <dxi-column dataField="notes" caption="Notes"></dxi-column>
+</dx-data-grid>

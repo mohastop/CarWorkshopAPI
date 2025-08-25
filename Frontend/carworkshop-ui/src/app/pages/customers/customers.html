@@ -1,0 +1,82 @@
+<h2>Customers</h2>
+
+<dx-data-grid
+  [dataSource]="customers"
+  keyExpr="customerID"
+  [showBorders]="true"
+  [rowAlternationEnabled]="true"
+  [columnAutoWidth]="true"
+  [columnHidingEnabled]="true"
+  [hoverStateEnabled]="true"
+>
+  <dxo-filter-row [visible]="true"></dxo-filter-row>
+  <dxo-header-filter [visible]="true"></dxo-header-filter>
+  <dxo-search-panel [visible]="true" placeholder="Search..."></dxo-search-panel>
+  <dxo-group-panel [visible]="true"></dxo-group-panel>
+  <dxo-paging [pageSize]="10"></dxo-paging>
+  <dxo-pager [showPageSizeSelector]="true" [allowedPageSizes]="[10,20,50]" [showInfo]="true"></dxo-pager>
+
+  <dxo-editing
+    mode="row"
+    [allowAdding]="true"
+    [allowUpdating]="true"
+    [allowDeleting]="true"
+    [useIcons]="true">
+  </dxo-editing>
+
+  <!-- Customer columns (complete) -->
+  <dxi-column dataField="customerID" caption="ID" [allowEditing]="false" width="80"></dxi-column>
+  <dxi-column dataField="name" caption="Name"></dxi-column>
+  <dxi-column dataField="address" caption="Address"></dxi-column>
+  <dxi-column dataField="phone" caption="Phone" width="140"></dxi-column>
+  <dxi-column dataField="email" caption="Email"></dxi-column>
+  <dxi-column dataField="type" caption="Type" width="120"></dxi-column>
+  <dxi-column dataField="status" caption="Status" width="120"></dxi-column>
+  <dxi-column dataField="createdAt" caption="Created At" dataType="date" width="150"></dxi-column>
+
+  <dxi-column type="buttons" width="160">
+    <dxi-button name="edit"></dxi-button>
+    <dxi-button name="delete"></dxi-button>
+  </dxi-column>
+
+  <dxo-master-detail [enabled]="true" template="contactsTemplate"></dxo-master-detail>
+
+<div *dxTemplate="let ctx of 'contactsTemplate'">
+  <h4 style="margin:8px 0">Contacts for {{ ctx.data.name }}</h4>
+
+  <dx-data-grid
+    [dataSource]="getContactsStore(ctx.data.customerID)"
+    keyExpr="contactID"
+    [showBorders]="true"
+    [rowAlternationEnabled]="true"
+    [columnAutoWidth]="true"
+    [columnHidingEnabled]="true"
+    [hoverStateEnabled]="true"
+    noDataText="No contacts for this customer yet"
+  >
+    <dxo-editing
+      mode="row"
+      [allowAdding]="true"
+      [allowUpdating]="true"
+      [allowDeleting]="true"
+      [useIcons]="true">
+    </dxo-editing>
+
+    <!-- column fields MUST match API exactly -->
+    <dxi-column dataField="contactID" caption="Contact ID" [allowEditing]="false" width="110"></dxi-column>
+    <dxi-column dataField="customerID" caption="Customer ID" [allowEditing]="false" width="120"></dxi-column>
+    <dxi-column dataField="name" caption="Name"></dxi-column>
+    <dxi-column dataField="email" caption="Email"></dxi-column>
+    <dxi-column dataField="phone" caption="Phone" width="140"></dxi-column>
+    <dxi-column dataField="role" caption="Role" width="120"></dxi-column>
+
+    <dxi-column type="buttons" width="140">
+      <dxi-button name="edit"></dxi-button>
+      <dxi-button name="delete"></dxi-button>
+    </dxi-column>
+  </dx-data-grid>
+</div>
+
+
+
+

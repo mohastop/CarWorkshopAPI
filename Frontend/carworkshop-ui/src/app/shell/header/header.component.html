@@ -1,0 +1,16 @@
+<dx-toolbar>
+  <div *dxTemplate="let data of 'items'">
+    <div style="display:flex; gap:16px; align-items:center;">
+      <b>Car Workshop</b>
+      <a routerLink="/customers">Customers & Vehicles</a>
+      <a routerLink="/projects">Projects & Tasks</a>
+      <a routerLink="/invoices">Invoices</a>
+      <a routerLink="/attendance">Attendance</a>
+
+      <a routerLink="/dashboard">Dashboard</a>
+      <div style="margin-left:auto;">
+        <a routerLink="/login">Logout</a>
+      </div>
+    </div>
+  </div>
+</dx-toolbar>

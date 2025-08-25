@@ -1,0 +1,444 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\carworkshopapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:carworkshopapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\models\\invoices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:models\\invoices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\controllers\\taskservicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:controllers\\taskservicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\controllers\\tasklinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:controllers\\tasklinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\models\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:models\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\controllers\\invoicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:controllers\\invoicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\controllers\\customercarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:controllers\\customercarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\controllers\\invoicelinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:controllers\\invoicelinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\models\\invoicelines.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:models\\invoicelines.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\controllers\\customercontactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:controllers\\customercontactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\controllers\\inventorygroupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:controllers\\inventorygroupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\controllers\\inventorygroupitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:controllers\\inventorygroupitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\models\\inventorygroupitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:models\\inventorygroupitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\models\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:models\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\models\\tasklines.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:models\\tasklines.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\models\\inventorygroups.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:models\\inventorygroups.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|c:\\users\\rasheed\\source\\repos\\carworkshopapi\\models\\customercontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22743E5-2126-49D4-B5D3-13D53A978680}|CarWorkshopAPI.csproj|solutionrelative:models\\customercontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AppDbContext.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\AppDbContext.cs",
+              "RelativeToolTip": "AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T23:55:23.702Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T15:01:38.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskServicesController.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\TaskServicesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TaskServicesController.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\TaskServicesController.cs",
+              "RelativeToolTip": "Controllers\\TaskServicesController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAvwDoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T23:59:34.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T15:00:14.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\TaskService.cs",
+              "RelativeDocumentMoniker": "Models\\TaskService.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\TaskService.cs",
+              "RelativeToolTip": "Models\\TaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T23:56:15.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProjectsController.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T15:01:46.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InvoicesController.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\InvoicesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InvoicesController.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\InvoicesController.cs",
+              "RelativeToolTip": "Controllers\\InvoicesController.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:11:40.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InventoryController.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\InventoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InventoryController.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\InventoryController.cs",
+              "RelativeToolTip": "Controllers\\InventoryController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T15:01:35.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CustomerCarController.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\CustomerCarController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerCarController.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\CustomerCarController.cs",
+              "RelativeToolTip": "Controllers\\CustomerCarController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAvwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T15:01:00.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Invoices.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\Invoices.cs",
+              "RelativeDocumentMoniker": "Models\\Invoices.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\Invoices.cs",
+              "RelativeToolTip": "Models\\Invoices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:10:55.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CarWorkshopAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\CarWorkshopAPI.csproj",
+              "RelativeDocumentMoniker": "CarWorkshopAPI.csproj",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\CarWorkshopAPI.csproj",
+              "RelativeToolTip": "CarWorkshopAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-10T15:13:49.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-02T00:18:51.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskLinesController.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\TaskLinesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TaskLinesController.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\TaskLinesController.cs",
+              "RelativeToolTip": "Controllers\\TaskLinesController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAIA3wDoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:08:16.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AttendanceController.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\AttendanceController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AttendanceController.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\AttendanceController.cs",
+              "RelativeToolTip": "Controllers\\AttendanceController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAswGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:01:16.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAADwv1wAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T15:16:07.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "InvoiceLinesController.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\InvoiceLinesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InvoiceLinesController.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\InvoiceLinesController.cs",
+              "RelativeToolTip": "Controllers\\InvoiceLinesController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAYwDkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:28:28.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "InventoryGroupItems.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\InventoryGroupItems.cs",
+              "RelativeDocumentMoniker": "Models\\InventoryGroupItems.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\InventoryGroupItems.cs",
+              "RelativeToolTip": "Models\\InventoryGroupItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:35:31.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CustomerContactsController.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\CustomerContactsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerContactsController.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\CustomerContactsController.cs",
+              "RelativeToolTip": "Controllers\\CustomerContactsController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:36:58.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InvoiceLines.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\InvoiceLines.cs",
+              "RelativeDocumentMoniker": "Models\\InvoiceLines.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\InvoiceLines.cs",
+              "RelativeToolTip": "Models\\InvoiceLines.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:27:49.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "InventoryGroupItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\InventoryGroupItemsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InventoryGroupItemsController.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\InventoryGroupItemsController.cs",
+              "RelativeToolTip": "Controllers\\InventoryGroupItemsController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAADwv1sAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:36:39.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "InventoryGroupsController.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\InventoryGroupsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InventoryGroupsController.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\InventoryGroupsController.cs",
+              "RelativeToolTip": "Controllers\\InventoryGroupsController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:36:21.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T15:19:39.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\Attendance.cs",
+              "RelativeDocumentMoniker": "Models\\Attendance.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\Attendance.cs",
+              "RelativeToolTip": "Models\\Attendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:00:36.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CustomerContact.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\CustomerContact.cs",
+              "RelativeDocumentMoniker": "Models\\CustomerContact.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\CustomerContact.cs",
+              "RelativeToolTip": "Models\\CustomerContact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:35:00.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "InventoryGroups.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\InventoryGroups.cs",
+              "RelativeDocumentMoniker": "Models\\InventoryGroups.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\InventoryGroups.cs",
+              "RelativeToolTip": "Models\\InventoryGroups.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:35:14.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TaskLines.cs",
+              "DocumentMoniker": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\TaskLines.cs",
+              "RelativeDocumentMoniker": "Models\\TaskLines.cs",
+              "ToolTip": "C:\\Users\\rasheed\\source\\repos\\CarWorkshopAPI\\Models\\TaskLines.cs",
+              "RelativeToolTip": "Models\\TaskLines.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:07:02.104Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

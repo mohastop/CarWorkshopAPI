@@ -1,0 +1,42 @@
+<h2>Vehicles</h2>
+
+<dx-data-grid
+  [dataSource]="vehicles"
+  keyExpr="carID"
+  [showBorders]="true"
+  [rowAlternationEnabled]="true"
+  [columnAutoWidth]="true"
+  [columnHidingEnabled]="true"
+  [hoverStateEnabled]="true"
+  (onSaving)="onSaving($event)"
+>
+  <dxo-filter-row [visible]="true"></dxo-filter-row>
+  <dxo-header-filter [visible]="true"></dxo-header-filter>
+  <dxo-search-panel [visible]="true" placeholder="Search..."></dxo-search-panel>
+  <dxo-group-panel [visible]="true"></dxo-group-panel>
+  <dxo-paging [pageSize]="10"></dxo-paging>
+  <dxo-pager [showPageSizeSelector]="true" [allowedPageSizes]="[10,20,50]" [showInfo]="true"></dxo-pager>
+
+  <dxo-editing mode="row" [allowAdding]="true" [allowUpdating]="true" [allowDeleting]="true" [useIcons]="true"></dxo-editing>
+
+  <dxi-column dataField="carID" caption="ID" [allowEditing]="false" width="80"></dxi-column>
+  <dxi-column dataField="customerID" caption="Customer ID" width="120"></dxi-column>
+  <dxi-column dataField="licensePlate" caption="Plate"></dxi-column>
+  <dxi-column dataField="plateType" caption="Plate Type" width="120"></dxi-column>
+  <dxi-column dataField="make" caption="Make"></dxi-column>
+  <dxi-column dataField="model" caption="Model"></dxi-column>
+  <dxi-column dataField="year" caption="Year" dataType="number" width="90"></dxi-column>
+  <dxi-column dataField="vin" caption="VIN"></dxi-column>
+  <dxi-column dataField="color" caption="Color" width="110"></dxi-column>
+  <dxi-column dataField="engineType" caption="Engine" width="120"></dxi-column>
+  <dxi-column dataField="transmissionType" caption="Transmission" width="130"></dxi-column>
+  <dxi-column dataField="status" caption="Status" width="110"></dxi-column>
+  <dxi-column dataField="warrantyStartDate" caption="Warranty Start" dataType="date"></dxi-column>
+  <dxi-column dataField="warrantyEndDate" caption="Warranty End" dataType="date"></dxi-column>
+  <dxi-column dataField="warrantyMaxMileage" caption="Max Mileage" dataType="number" width="130"></dxi-column>
+
+  <dxi-column type="buttons" width="200">
+    <dxi-button name="edit"></dxi-button>
+    <dxi-button name="delete"></dxi-button>
+  </dxi-column>
+</dx-data-grid>

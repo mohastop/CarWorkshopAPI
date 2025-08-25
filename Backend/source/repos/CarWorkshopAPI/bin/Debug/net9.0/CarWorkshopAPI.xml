@@ -1,0 +1,382 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CarWorkshopAPI</name>
+    </assembly>
+    <members>
+        <member name="M:CarWorkshopAPI.Controllers.AttendanceController.CheckIn(CarWorkshopAPI.Controllers.AttendanceController.CheckInDto)">
+            <summary>
+            Check in an employee for the day.  
+            Prevents multiple open sessions for the same employee.
+            </summary>
+            <param name="dto">Employee ID and optional notes for the shift.</param>
+            <response code="201">Employee successfully checked in.</response>
+            <response code="400">Employee already has an active attendance record.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.AttendanceController.CheckOut(CarWorkshopAPI.Controllers.AttendanceController.CheckOutDto)">
+            <summary>
+            Check out an employee and close their latest open attendance session.
+            </summary>
+            <param name="dto">Employee ID to check out.</param>
+            <response code="204">Employee successfully checked out.</response>
+            <response code="400">No active attendance found for the employee.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.AttendanceController.GetById(System.Int32)">
+            <summary>
+            Get a specific attendance record by its ID.
+            </summary>
+            <param name="id">Attendance ID.</param>
+            <response code="200">Attendance record found.</response>
+            <response code="404">Attendance record not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.AttendanceController.List(System.Nullable{System.Int32},System.Nullable{System.DateTime},System.Nullable{System.DateTime})">
+            <summary>
+            List attendance records, optionally filtered by employee and date range.
+            </summary>
+            <param name="employeeId">Filter by specific employee ID.</param>
+            <param name="from">Start date (UTC).</param>
+            <param name="to">End date (UTC).</param>
+            <response code="200">List of attendance records.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomerCarsController.GetCustomerCars">
+            <summary>
+            Get all customer cars.
+            </summary>
+            <response code="200">List of all customer cars retrieved successfully.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomerCarsController.GetCustomerCar(System.Int32)">
+            <summary>
+            Get a specific customer car by ID.
+            </summary>
+            <param name="id">The car's ID.</param>
+            <response code="200">Customer car found.</response>
+            <response code="404">Customer car not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomerCarsController.PutCustomerCar(System.Int32,CarWorkshopAPI.Models.CustomerCar)">
+            <summary>
+            Update an existing customer's car details.
+            </summary>
+            <param name="id">The car's ID.</param>
+            <param name="customerCar">The updated car object.</param>
+            <response code="204">Car updated successfully.</response>
+            <response code="400">The provided ID does not match the car's ID.</response>
+            <response code="404">Car not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomerCarsController.PostCustomerCar(CarWorkshopAPI.Models.CustomerCar)">
+            <summary>
+            Add a new car for a customer.
+            </summary>
+            <param name="customerCar">The car object to create.</param>
+            <response code="201">Car added successfully.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomerCarsController.DeleteCustomerCar(System.Int32)">
+            <summary>
+            Delete a customer's car by ID.
+            </summary>
+            <param name="id">The car's ID.</param>
+            <response code="204">Car deleted successfully.</response>
+            <response code="404">Car not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomerContactsController.GetCustomerContacts">
+            <summary>Get all customer contacts.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomerContactsController.GetCustomerContact(System.Int32)">
+            <summary>Get a specific customer contact by ID.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomerContactsController.PutCustomerContact(System.Int32,CarWorkshopAPI.Models.CustomerContact)">
+            <summary>Update a customer contact.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomerContactsController.PostCustomerContact(CarWorkshopAPI.Models.CustomerContact)">
+            <summary>Create a new customer contact.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomerContactsController.DeleteCustomerContact(System.Int32)">
+            <summary>Delete a customer contact by ID.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomersController.GetCustomers">
+            <summary>
+            Get all customers in the system.
+            </summary>
+            <response code="200">List of customers retrieved successfully.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomersController.GetContactsByCustomer(System.Int32)">
+            <summary>
+            Get a specific customer by their ID.
+            </summary>
+            <param name="id">The customer's ID.</param>
+            <response code="200">Customer found.</response>
+            <response code="404">Customer not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomersController.PutCustomer(System.Int32,CarWorkshopAPI.Models.Customer)">
+            <summary>
+            Update an existing customer's details.
+            </summary>
+            <param name="id">The customer's ID.</param>
+            <param name="customer">The updated customer object.</param>
+            <response code="204">Customer updated successfully.</response>
+            <response code="400">The provided ID does not match the customer's ID.</response>
+            <response code="404">Customer not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomersController.PostCustomer(CarWorkshopAPI.Models.Customer)">
+            <summary>
+            Create a new customer.
+            </summary>
+            <param name="customer">The customer object to create.</param>
+            <response code="201">Customer created successfully.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.CustomersController.DeleteCustomer(System.Int32)">
+            <summary>
+            Delete a customer by their ID.
+            </summary>
+            <param name="id">The customer's ID.</param>
+            <response code="204">Customer deleted successfully.</response>
+            <response code="404">Customer not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.EmployeesController.GetEmployees">
+            <summary>
+            Get all employees.
+            </summary>
+            <response code="200">List of employees retrieved successfully.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.EmployeesController.GetEmployee(System.Int32)">
+            <summary>
+            Get a specific employee by ID.
+            </summary>
+            <param name="id">The employee's ID.</param>
+            <response code="200">Employee found.</response>
+            <response code="404">Employee not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.EmployeesController.PutEmployee(System.Int32,CarWorkshopAPI.Models.Employee)">
+            <summary>
+            Update an employee's details.
+            </summary>
+            <param name="id">The employee's ID.</param>
+            <param name="employee">The updated employee object.</param>
+            <response code="204">Employee updated successfully.</response>
+            <response code="400">The provided ID does not match the employee's ID.</response>
+            <response code="404">Employee not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.EmployeesController.PostEmployee(CarWorkshopAPI.Models.Employee)">
+            <summary>
+            Add a new employee.
+            </summary>
+            <param name="employee">The employee object to create.</param>
+            <response code="201">Employee created successfully.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.EmployeesController.DeleteEmployee(System.Int32)">
+            <summary>
+            Delete an employee by ID.
+            </summary>
+            <param name="id">The employee's ID.</param>
+            <response code="204">Employee deleted successfully.</response>
+            <response code="404">Employee not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryController.GetInventory">
+            <summary>Get all inventory items.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryController.GetInventory(System.Int32)">
+            <summary>Get a specific inventory item by ID.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryController.PutInventory(System.Int32,CarWorkshopAPI.Models.Inventory)">
+            <summary>Update an inventory item.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryController.PostInventory(CarWorkshopAPI.Models.Inventory)">
+            <summary>Add a new inventory item.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryController.DeleteInventory(System.Int32)">
+            <summary>Delete an inventory item by ID.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryGroupItemsController.GetInventoryGroupItems">
+            <summary>Get all inventory group items.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryGroupItemsController.GetInventoryGroupItem(System.Int32,System.Int32)">
+            <summary>Get a specific inventory group item by composite key.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryGroupItemsController.PutInventoryGroupItem(System.Int32,System.Int32,CarWorkshopAPI.Models.InventoryGroupItem)">
+            <summary>Update an inventory group item.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryGroupItemsController.PostInventoryGroupItem(CarWorkshopAPI.Models.InventoryGroupItem)">
+            <summary>Create a new inventory group item.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryGroupItemsController.DeleteInventoryGroupItem(System.Int32,System.Int32)">
+            <summary>Delete an inventory group item by composite key.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryGroupsController.GetInventoryGroups">
+            <summary>Get all inventory groups.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryGroupsController.GetInventoryGroup(System.Int32)">
+            <summary>Get a specific inventory group by ID.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryGroupsController.PutInventoryGroup(System.Int32,CarWorkshopAPI.Models.InventoryGroup)">
+            <summary>Update an inventory group.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryGroupsController.PostInventoryGroup(CarWorkshopAPI.Models.InventoryGroup)">
+            <summary>Create a new inventory group.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InventoryGroupsController.DeleteInventoryGroup(System.Int32)">
+            <summary>Delete an inventory group by ID.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InvoiceLinesController.GetInvoiceLines">
+            <summary>
+            Get all invoice lines.
+            </summary>
+            <response code="200">List of invoice lines retrieved successfully.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InvoiceLinesController.GetInvoiceLine(System.Int32)">
+            <summary>
+            Get a specific invoice line by ID.
+            </summary>
+            <param name="id">The invoice line's ID.</param>
+            <response code="200">Invoice line found.</response>
+            <response code="404">Invoice line not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InvoiceLinesController.PutInvoiceLine(System.Int32,CarWorkshopAPI.Models.InvoiceLine)">
+            <summary>
+            Update an existing invoice line.
+            </summary>
+            <param name="id">The invoice line's ID.</param>
+            <param name="invoiceLine">The updated invoice line object.</param>
+            <response code="204">Invoice line updated successfully.</response>
+            <response code="400">The provided ID does not match the invoice line's ID.</response>
+            <response code="404">Invoice line not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InvoiceLinesController.PostInvoiceLine(CarWorkshopAPI.Models.InvoiceLine)">
+            <summary>
+            Create a new invoice line.
+            </summary>
+            <param name="invoiceLine">The invoice line object to create.</param>
+            <response code="201">Invoice line created successfully.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InvoiceLinesController.DeleteInvoiceLine(System.Int32)">
+            <summary>
+            Delete an invoice line by ID.
+            </summary>
+            <param name="id">The invoice line's ID.</param>
+            <response code="204">Invoice line deleted successfully.</response>
+            <response code="404">Invoice line not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InvoicesController.GetInvoices">
+            <summary>
+            Returns all invoices.
+            </summary>
+            <response code="200">List of invoices.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InvoicesController.GetInvoice(System.Int32)">
+            <summary>
+            Returns a single invoice by ID.
+            </summary>
+            <param name="id">Invoice ID.</param>
+            <response code="200">Invoice found.</response>
+            <response code="404">Invoice not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InvoicesController.PutInvoice(System.Int32,CarWorkshopAPI.Models.Invoice)">
+            <summary>
+            Updates an existing invoice.
+            </summary>
+            <param name="id">Invoice ID.</param>
+            <param name="invoice">Updated invoice object.</param>
+            <response code="204">Invoice updated successfully.</response>
+            <response code="400">ID mismatch or invalid data.</response>
+            <response code="404">Invoice not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InvoicesController.PostInvoice(CarWorkshopAPI.Models.Invoice)">
+            <summary>
+            Creates a new invoice manually.
+            </summary>
+            <param name="invoice">Invoice object to create.</param>
+            <response code="201">Invoice created successfully.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InvoicesController.DeleteInvoice(System.Int32)">
+            <summary>
+            Deletes an invoice by ID.
+            </summary>
+            <param name="id">Invoice ID.</param>
+            <response code="204">Invoice deleted successfully.</response>
+            <response code="404">Invoice not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InvoicesController.GetInvoiceWithLines(System.Int32)">
+            <summary>
+            Returns an invoice with its associated invoice lines.
+            </summary>
+            <param name="id">Invoice ID.</param>
+            <response code="200">Invoice and lines returned.</response>
+            <response code="404">Invoice not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InvoicesController.CreateFromTask(System.Int32)">
+            <summary>
+            Creates an invoice from all TaskLines of a specific Task.
+            Skips TaskLines already invoiced.
+            </summary>
+            <param name="taskId">TaskService ID.</param>
+            <response code="201">Invoice created successfully.</response>
+            <response code="400">No TaskLines found or total amount is 0.</response>
+            <response code="404">Task not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.InvoicesController.CreateFromProject(System.Int32)">
+            <summary>
+            Creates an invoice from all TaskLines under a specific Project.
+            Skips TaskLines already invoiced.
+            </summary>
+            <param name="projectId">Project ID.</param>
+            <response code="201">Invoice created successfully.</response>
+            <response code="400">No TaskLines found or total amount is 0.</response>
+            <response code="404">Project not found.</response>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.ProjectsController.GetProjects">
+            <summary>Get all projects.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.ProjectsController.GetProject(System.Int32)">
+            <summary>Get a specific project by ID.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.ProjectsController.PutProject(System.Int32,CarWorkshopAPI.Models.Project)">
+            <summary>Update a project.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.ProjectsController.PostProject(CarWorkshopAPI.Models.Project)">
+            <summary>Create a new project.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.ProjectsController.DeleteProject(System.Int32)">
+            <summary>Delete a project by ID.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.TaskLinesController.GetTaskLines">
+            <summary>Get all task lines.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.TaskLinesController.GetTaskLine(System.Int32)">
+            <summary>Get a specific task line by ID.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.TaskLinesController.PutTaskLine(System.Int32,CarWorkshopAPI.Models.TaskLine)">
+            <summary>Update a task line.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.TaskLinesController.PostTaskLine(CarWorkshopAPI.Models.TaskLine)">
+            <summary>Create a new task line.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.TaskLinesController.DeleteTaskLine(System.Int32)">
+            <summary>Delete a task line by ID.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.TaskServicesController.GetTasks">
+            <summary>Get all task services.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.TaskServicesController.GetTask(System.Int32)">
+            <summary>Get a specific task service by ID.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.TaskServicesController.PutTask(System.Int32,CarWorkshopAPI.Models.TaskService)">
+            <summary>Update a task service.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.TaskServicesController.PostTask(CarWorkshopAPI.Models.TaskService)">
+            <summary>Create a new task service.</summary>
+        </member>
+        <member name="M:CarWorkshopAPI.Controllers.TaskServicesController.DeleteTask(System.Int32)">
+            <summary>Delete a task service by ID.</summary>
+        </member>
+        <member name="T:CarWorkshopAPI.Migrations.AddAttendance">
+            <inheritdoc />
+        </member>
+        <member name="M:CarWorkshopAPI.Migrations.AddAttendance.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:CarWorkshopAPI.Migrations.AddAttendance.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:CarWorkshopAPI.Migrations.AddAttendance.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

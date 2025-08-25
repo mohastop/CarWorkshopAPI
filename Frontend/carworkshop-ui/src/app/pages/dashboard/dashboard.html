@@ -1,0 +1,52 @@
+<h2>Dashboard</h2>
+
+<!-- KPI cards (simple, no custom CSS) -->
+<div style="display:grid;grid-template-columns:repeat(3, minmax(220px, 1fr));gap:16px;margin-bottom:20px;">
+  <div style="padding:14px;border:1px solid #e0e0e0;border-radius:10px;">
+    <div style="font-size:13px;opacity:.7;">Customers</div>
+    <div style="font-size:26px;font-weight:600;">{{ totalCustomers }}</div>
+  </div>
+  <div style="padding:14px;border:1px solid #e0e0e0;border-radius:10px;">
+    <div style="font-size:13px;opacity:.7;">Vehicles</div>
+    <div style="font-size:26px;font-weight:600;">{{ totalVehicles }}</div>
+  </div>
+  <div style="padding:14px;border:1px solid #e0e0e0;border-radius:10px;">
+    <div style="font-size:13px;opacity:.7;">Projects</div>
+    <div style="font-size:26px;font-weight:600;">{{ totalProjects }}</div>
+  </div>
+  <div style="padding:14px;border:1px solid #e0e0e0;border-radius:10px;">
+    <div style="font-size:13px;opacity:.7;">Tasks</div>
+    <div style="font-size:26px;font-weight:600;">{{ totalTasks }}</div>
+  </div>
+  <div style="padding:14px;border:1px solid #e0e0e0;border-radius:10px;">
+    <div style="font-size:13px;opacity:.7;">Invoices</div>
+    <div style="font-size:26px;font-weight:600;">{{ totalInvoices }}</div>
+  </div>
+  <div style="padding:14px;border:1px solid #e0e0e0;border-radius:10px;">
+    <div style="font-size:13px;opacity:.7;">Total Revenue</div>
+    <div style="font-size:26px;font-weight:600;">{{ totalRevenue | number:'1.0-2' }}</div>
+  </div>
+</div>
+
+<!-- Charts -->
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+  <!-- Revenue by Month -->
+  <dx-chart
+    id="revenueByMonth"
+    [dataSource]="revenueByMonth"
+    title="Revenue by Month">
+    <dxi-series
+      argumentField="month"
+      valueField="amount"
+      type="bar">
+    </dxi-series>
+  </dx-chart>
+
+  <!-- Task Status Distribution -->
+  <dx-pie-chart
+    id="taskStatus"
+    [dataSource]="taskStatusData"
+    title="Tasks by Status">
+    <dxi-series argumentField="status" valueField="count"></dxi-series>
+  </dx-pie-chart>
+</div>
